@@ -79,12 +79,6 @@ flowchart LR
 | **Action Validation** | Provides a checkpoint before execution; sensitive actions may require confirmation. |
 | **Execution** | Carries out the approved digital action and returns feedback to the agent. |
 
-## 👨‍💻 About the Developer
-
-**AI & Neural Networks Specialist | Cybersecurity | Automation & Intelligent Systems | Agentic AI Systems | Scripting | Data Analysis | Networking**
-
-And, after all, still the kid who sits at a computer and writes code with passion.
-
 ## 🚀 Project status
 
 NOVA-AI is a modular agent project/concept. The features above describe the intended design; available capabilities depend on the implementation and configured tools in a given version.
