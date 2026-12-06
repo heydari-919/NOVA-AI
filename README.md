@@ -16,10 +16,10 @@ A modular AI-agent concept for understanding commands, planning tasks, and inter
 
 ## 🧭 How NOVA works
 
-NOVA is designed to translate a user's natural-language request into a planned task, choose an appropriate tool, validate the action, and return the result. The diagram shows the intended architecture and flow described in this repository.
+NOVA is designed to translate a user's natural-language request into a planned task, choose an appropriate tool, validate the action, and return the result. The diagram shows the intended architecture:
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"background":"#07111F","primaryColor":"#101F35","primaryTextColor":"#E6F7FF","primaryBorderColor":"#00E5FF","lineColor":"#00B8D9","secondaryColor":"#17243A","tertiaryColor":"#101F35","edgeLabelBackground":"#07111F","fontFamily":"ui-monospace, SFMono-Regular, Menlo, monospace"}}}%%
+%%{init: {"theme":"base","themeVariables":{"background":"#07111F","primaryColor":"#101F35","primaryTextColor":"#E6F7FF","primaryBorderColor":"#00E5FF","lineColor":"#00B8D9","secondaryColor":"#17247","tertiaryColor":"#0D1A2B","clusterBkg":"#0D1A2B","clusterBorder":"#29435C","edgeLabelBackground":"#07111F","fontFamily":"Inter,Segoe UI,Arial,sans-serif"}}}%%
 flowchart LR
     U([👤 USER<br/>Natural-language intent]) --> C
 
@@ -78,6 +78,12 @@ flowchart LR
 | **GUI Tool** | Interprets graphical interfaces and carries out supported UI interactions. |
 | **Action Validation** | Provides a checkpoint before execution; sensitive actions may require confirmation. |
 | **Execution** | Carries out the approved digital action and returns feedback to the agent. |
+
+## 👨‍💻 About the Developer
+
+**AI & Neural Networks Specialist | Cybersecurity | Automation & Intelligent Systems | Agentic AI Systems | Scripting | Data Analysis | Networking**
+
+And, after all, still the kid who sits at a computer and writes code with passion.
 
 ## 🚀 Project status
 
